@@ -32,9 +32,3 @@ Docker, Git, Railway.
 ## 🌍 Beyond the Code
  
 I'm navigating between code and adventure 🏄‍♂️. I love challenges and hitting the gym 🏋️, and I am eager for ambitious collaborations.
- 
-## 🔗 Connect with me
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/corentin-deldalle-38bb55244/))
-
- 
